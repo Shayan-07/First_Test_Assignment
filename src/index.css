@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+:root{
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 62.5%;
+}
+
+.cardOpt{
+    @apply flex justify-between items-center hover:bg-gray-200 active:bg-gray-300 cursor-pointer py-2.5 px-5 rounded-lg transition-colors duration-400
+}
