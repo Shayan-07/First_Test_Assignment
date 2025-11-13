@@ -17,8 +17,12 @@ function App() {
   }
 
   const handleClearList = () => {
-    setIsAllCheck(false)
-    setIsPageCheck(isPageCheck.map(val => false))
+    if (!isPageCheck?.find(val => val == true)) {
+      alert('Kindly perform an action first.')
+    } else {
+      setIsAllCheck(false)
+      setIsPageCheck(isPageCheck.map(val => false))
+    }
   }
 
   return (
